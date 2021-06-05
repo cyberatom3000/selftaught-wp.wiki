@@ -17,12 +17,12 @@ How to overlap images using html/css:
  
 Overlapping images using above methods worked out in codepen.io :
   ###  HTML  ###
-<body>
+<!-- <body>
   <div style="position: relative; left: 0; top: 0;">
     <img src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/110238/portrait1.jpeg" class="fishes"/>
     <img src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/110238/texture-waves-cropped.jpg" class="fish"/>
   </div>
-</body>
+</body> -->
 
   ### CSS  ###
 // Non relevant styles
